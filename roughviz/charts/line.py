@@ -98,20 +98,11 @@ class Line(BaseChart):
 
     @staticmethod
     def _check_input_data(data):
-        if not isinstance(data, str):
-            raise TypeError("Only valid type of data is objects")
-        elif isinstance(data, str) and not data.endswith(DATA_TYPE):
-            raise ValueError(
-                "Wrong format of data, has be to either csv or tsv format."
-            )
-        elif isinstance(data, str) and not os.path.exists(data):
-            raise FileNotFoundError("The data file is not found.")
+        pass
 
     def _assign_input_values(self, values, labels, **ys_dict):
-        for y, value in ys_dict.items():
-            self.opts[y] = value
+        pass
 
     def set_options(self, **kwargs):
 
-        mapping = {**self.BASE_KWARGS, **self.LINE_KWARGS}
-        self._set_kwargs(mapping, **kwargs)
+        pass

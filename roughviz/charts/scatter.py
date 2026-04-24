@@ -89,21 +89,11 @@ class Scatter(BaseChart):
 
     @staticmethod
     def _check_input_data(data):
-        if not isinstance(data, (str, dict, pd.DataFrame)):
-            raise TypeError("Only valid type of data is str and dictionary and pandas DataFrame.")
-        elif isinstance(data, str) and not data.endswith(DATA_TYPE):
-            raise ValueError("Wrong type of data")
-        elif isinstance(data, dict) and set(data.keys()) != SCATTER_DATA_KEYS:
-            raise ValueError("Has to be x and y")
+        pass
 
     def _assign_input_values(self, x, y):
-        if isinstance(self.data, str) and (not x or not y):
-            raise ValueError("You need to specify x and y as separate" "attributes.")
-
-        self.opts["x"] = x
-        self.opts["y"] = y
+        pass
 
     def set_options(self, **kwargs):
 
-        mapping = {**self.BASE_KWARGS, **self.SCATTER_KWARGS}
-        self._set_kwargs(mapping, **kwargs)
+        pass

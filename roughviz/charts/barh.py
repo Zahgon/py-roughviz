@@ -55,5 +55,4 @@ class Barh(BaseChart):
         self._set_kwargs(**kwargs)
 
     def set_options(self, **kwargs):
-        mapping = {**self.BASE_KWARGS, **self.BARH_KWARGS}
-        self._set_kwargs(mapping, **kwargs)
+        pass

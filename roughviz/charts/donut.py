@@ -41,5 +41,4 @@ class Donut(BaseChart):
         self._set_kwargs(**kwargs)
 
     def set_options(self, **kwargs):
-        mapping = {**self.BASE_KWARGS, **self.DONUT_KWARGS}
-        self._set_kwargs(mapping, **kwargs)
+        pass

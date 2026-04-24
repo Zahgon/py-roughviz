@@ -12,14 +12,6 @@ class RenderEngine:
         self.tmpl_file = tmpl_file
 
     def render_notebook(self):
-        if hasattr(self, "render_to_tmpl"):
-            self.render_to_tmpl()
-
-        with open(self.tmpl_file) as f:
-            tmpl_file = f.read()
-        tmpl = Template(tmpl_file)
-
-        output = tmpl.render(chart=self)
-        return display(HTML(output))
+        pass
 
     show = render_notebook

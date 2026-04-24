@@ -72,17 +72,10 @@ class StackedBar(BaseChart):
 
     @staticmethod
     def _check_input_data(data):
-        if not isinstance(data, list):
-            raise TypeError("Only valid type of data is list.")
-        if not all([isinstance(element, dict) for element in data]):
-            raise TypeError("All elements in data need to be dictionary")
+        pass
 
     def _assign_input_values(self, values, labels):
-        data_keys = self.data[0].keys()
-        if labels not in data_keys:
-            raise ValueError("Label has be to one of labels in data.")
-        self.opts["labels"] = labels
+        pass
 
     def set_options(self, **kwargs):
-        mapping = {**self.BASE_KWARGS, **self.STACKED_BAR_KWARGS}
-        self._set_kwargs(mapping, **kwargs)
+        pass
